@@ -270,11 +270,11 @@ function homeView(route) {
           </div></fieldset>
           <label class="search-label" for="query">キーワード</label>
           <input id="query" class="search-input" name="q" type="search" enterkeyhint="search" spellcheck="false"
-            autocapitalize="off" maxlength="${QUERY_LIMIT}" value="${html(query)}" placeholder="例：冷蔵庫、傘、申請書"
+            autocapitalize="off" maxlength="${QUERY_LIMIT}" value="${html(query)}" placeholder="例：冷蔵庫、傘、鉛筆、電卓"
             aria-describedby="query-error">
           <p id="query-error" class="search-error" role="alert" hidden></p>
           <div class="search-examples"><span>入力例</span>
-            ${['冷蔵庫', '傘', '申請書'].map((word) => `<button type="button" data-action="example" data-word="${word}">${word}</button>`).join('')}
+            ${['冷蔵庫', '傘', '鉛筆', '椅子', '電卓', '時計'].map((word) => `<button type="button" data-action="example" data-word="${word}">${word}</button>`).join('')}
           </div>
           <div class="search-actions">
             <button class="button button-primary" type="submit">${icon('search')} 検索</button>
@@ -284,7 +284,7 @@ function homeView(route) {
         <div class="key-guide search-source">
           <div aria-live="polite">
             <p class="key-guide-message"></p>
-            <p class="key-guide-note">キーなしでも「冷蔵庫」「傘」などの見本公報を検索できます。</p>
+            <p class="key-guide-note">キーなしで101件の収録公報（特別公報を含む）を検索できます。</p>
           </div>
           ${apiKeyButton()}
         </div>
