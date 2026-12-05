@@ -2769,7 +2769,42 @@ const EXTRA_FREE = [
     "figureView": 11
   }
 ].map(({serial,id,kind,classCode,subject,...content})=>sample(id,serial,kind,classCode,subject,content));
-const CATALOG = [...COLD, ...UMBRELLAS, ...GENERAL, ...EXTRA_FREE];
+const ADMIRAL_ELEVATOR = sample('adm-012', 8012, 'patent', 'B02', 'エレベーター 昇降機 昇降装置 ADMIRAL アドミラル ETERNAL ELEVATOR', {
+  "date": "2026-12-05",
+  "title": "到着先連続型昇降装置",
+  "abstract": "指定階への到着ごとに別の昇降機へ乗り継がせ、個々の運行を完了させながら移動全体を終了させない。",
+  "field": "昇降装置における到着判定及び乗継経路の制御に関する。",
+  "background": "従来の昇降装置では、指定階に到着すると乗客は目的地に向けて退出する。",
+  "problem": "指定階への到着によって昇降装置の利用が終了することを防ぐ。",
+  "solution": "指定階への到着を検知して到着音を発し、開扉時に次のかごへの通路を形成する。次のかごに新たな階数選択部を設け、同じ手順を繰り返す。",
+  "effect": "到着実績を継続的に積算しつつ、最終目的地への到達を運行記録の対象外とすることができる。",
+  "claims": [
+    "階数選択部、到着検知部、到着音発生部、及び開扉時に次の昇降装置のかごに接続する乗継部を備え、各回の到着後に新たな階数選択を受け付ける昇降装置。"
+  ],
+  "review": "到着回数を増加させながら移動の終了を生じさせない。到着の成功と目的の達成を分離する構成に無用性を認める。",
+  "citations": [
+    "decisions",
+    "free-7072"
+  ],
+  "figure": {
+    "parts": [
+      {
+        "name": "階数選択部"
+      },
+      {
+        "name": "到着検知部"
+      },
+      {
+        "name": "かご"
+      },
+      {
+        "name": "乗継部"
+      }
+    ]
+  },
+  "figureView": 6
+});
+const CATALOG = [...COLD, ...UMBRELLAS, ...GENERAL, ...EXTRA_FREE, ADMIRAL_ELEVATOR];
 const SAMPLE_BY_ID = new Map([...CATALOG, SELF].map((entry) => [entry.id, entry]));
 const LENSES = [
   '閉館直後の展示室と来館者計数', '録音に含まれなかった時間', '組版における頁の裏側',

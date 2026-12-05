@@ -607,6 +607,7 @@ function publicationView(route, id) {
           ${documentSection('claims', claimHeading, claims)}
           ${documentSection('review', '無用性審査結果', `<div class="review-block ${html(entry.verdict)}">${verdictBadge(entry)}<p>${html(entry.review)}</p></div>`)}
           ${documentSection('citations', '引用公報', citations.length ? recordLinks(citations, batch?.id) : '<p>該当する引用公報はありません。</p>')}
+          ${entry.id === 'adm-012' && entry.source === 'sample' ? documentSection('external-references', '出願者・関連資料', '<p>出願者：<a href="https://masato-lab.pages.dev/admiral-industries/">ADMIRAL INDUSTRIES</a></p><p><a href="https://masato-lab.pages.dev/admiral-industries/research/adm-012.html">技術資料 ADM-RD-012</a> ／ <a href="https://masato-lab.pages.dev/apps/toto-nippo/2026-12-05-elevator.html">東都日報　運行開始の記事</a></p>') : ''}
         </div>
       </article>
       <aside class="document-side">

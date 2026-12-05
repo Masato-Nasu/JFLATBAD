@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'; script-src 'sha256-cy2XjOiBdxTl2CRjbaG9LRpDU23GLOg0eBr+MSmqMh0='; style-src 'sha256-IxCZIZYzpdOOzkFTnBAZAszQApmTiSvfdiGBQHaqRYY='; img-src data:; connect-src https://api.openai.com">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'; script-src 'sha256-Ef+YBhbTiygK6ErupF2YK+wpCmNgl3Fw80M9Sfks7aI='; style-src 'sha256-IxCZIZYzpdOOzkFTnBAZAszQApmTiSvfdiGBQHaqRYY='; img-src data:; connect-src https://api.openai.com">
   <meta name="theme-color" content="#172f50">
   <meta name="description" content="無用発明庁による架空の特許・不実用新案公報検索。実在の特許機関とは無関係のパロディ作品です。">
   <title>JFLATBAD | 特許・不実用新案公報検索</title>
@@ -962,7 +962,2421 @@ const SELF = sample(SELF_ID, 1, 'patent', 'E05', '認定 審査 装置', {
   citations: [SELF_ID]
 });
 
-const CATALOG = [...COLD, ...UMBRELLAS, ...GENERAL];
+
+const EXTRA_FREE = [
+  {
+    "id": "free-7001",
+    "serial": 7001,
+    "kind": "patent",
+    "classCode": "A01",
+    "subject": "鉛筆",
+    "title": "筆記開始位置復元鉛筆",
+    "abstract": "筆記後に芯の突出量を元に戻す。",
+    "field": "鉛筆に関する装置又は付属具に関する。",
+    "background": "筆記に伴って芯が短くなる。",
+    "problem": "芯の消耗を使用前の突出位置から判別できなくする。",
+    "solution": "芯送りねじを筆記前の位置まで回す補正環を備える。",
+    "effect": "芯の消耗を使用前の突出位置から判別できなくすることができる。",
+    "claims": [
+      "芯送りねじと、補正環とを備え、筆記後に芯の突出量を元に戻すように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7002"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "芯送りねじ"
+        },
+        {
+          "name": "補正環"
+        }
+      ]
+    },
+    "figureView": 0
+  },
+  {
+    "id": "free-7002",
+    "serial": 7002,
+    "kind": "model",
+    "classCode": "B02",
+    "subject": "鉛筆",
+    "title": "消去範囲先行指定鉛筆",
+    "abstract": "書く前に消す範囲を指定する。",
+    "field": "鉛筆に関する装置又は付属具に関する。",
+    "background": "消去対象は筆記後に決まる。",
+    "problem": "筆記前に消去作業を確定する。",
+    "solution": "紙面に消去枠を押印する先端環を備える。",
+    "effect": "筆記前に消去作業を確定することができる。",
+    "claims": [
+      "先端環と、押印枠とを備え、書く前に消す範囲を指定するように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7003"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "先端環"
+        },
+        {
+          "name": "押印枠"
+        }
+      ]
+    },
+    "figureView": 1
+  },
+  {
+    "id": "free-7003",
+    "serial": 7003,
+    "kind": "patent",
+    "classCode": "C03",
+    "subject": "鉛筆",
+    "title": "未筆記距離計測軸",
+    "abstract": "紙から離れた間の移動距離だけを測る。",
+    "field": "鉛筆に関する装置又は付属具に関する。",
+    "background": "筆記中の移動が記録される。",
+    "problem": "文字形成に寄与しない移動を記録する。",
+    "solution": "芯の接触で計数を停止する距離計を備える。",
+    "effect": "文字形成に寄与しない移動を記録することができる。",
+    "claims": [
+      "接触子と、距離計とを備え、紙から離れた間の移動距離だけを測るように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7004"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "接触子"
+        },
+        {
+          "name": "距離計"
+        }
+      ]
+    },
+    "figureView": 2
+  },
+  {
+    "id": "free-7004",
+    "serial": 7004,
+    "kind": "model",
+    "classCode": "D04",
+    "subject": "鉛筆",
+    "title": "削り屑原形配列器",
+    "abstract": "削り屑を削る前の順番に並べる。",
+    "field": "鉛筆に関する装置又は付属具に関する。",
+    "background": "削り屑は混ざって排出される。",
+    "problem": "不要物の順序を保持する。",
+    "solution": "削り口に連動する螺旋受け皿を備える。",
+    "effect": "不要物の順序を保持することができる。",
+    "claims": [
+      "削り口と、螺旋受け皿とを備え、削り屑を削る前の順番に並べるように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7005"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "削り口"
+        },
+        {
+          "name": "螺旋受け皿"
+        }
+      ]
+    },
+    "figureView": 3
+  },
+  {
+    "id": "free-7005",
+    "serial": 7005,
+    "kind": "patent",
+    "classCode": "E05",
+    "subject": "鉛筆",
+    "title": "握持位置追跡消去軸",
+    "abstract": "握った痕跡を直後に拭き取る。",
+    "field": "鉛筆に関する装置又は付属具に関する。",
+    "background": "軸に握持痕が残る。",
+    "problem": "握った場所の記録だけを消す。",
+    "solution": "指を離すと移動する環状拭き取り材を備える。",
+    "effect": "握った場所の記録だけを消すことができる。",
+    "claims": [
+      "環状拭き取り材と、復帰ばねとを備え、握った痕跡を直後に拭き取るように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7006"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "環状拭き取り材"
+        },
+        {
+          "name": "復帰ばね"
+        }
+      ]
+    },
+    "figureView": 4
+  },
+  {
+    "id": "free-7006",
+    "serial": 7006,
+    "kind": "model",
+    "classCode": "A01",
+    "subject": "鉛筆",
+    "title": "予備芯非使用確認器",
+    "abstract": "予備芯が使われていないことを確認する。",
+    "field": "鉛筆に関する装置又は付属具に関する。",
+    "background": "予備芯は必要時に使用できる。",
+    "problem": "予備の状態を維持して使用を阻む。",
+    "solution": "予備芯の取出し口に確認用封止板を置く構成を備える。",
+    "effect": "予備の状態を維持して使用を阻むことができる。",
+    "claims": [
+      "封止板と、芯収納部とを備え、予備芯が使われていないことを確認するように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7001"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "封止板"
+        },
+        {
+          "name": "芯収納部"
+        }
+      ]
+    },
+    "figureView": 5
+  },
+  {
+    "id": "free-7007",
+    "serial": 7007,
+    "kind": "patent",
+    "classCode": "B02",
+    "subject": "椅子",
+    "title": "離席後座面温度保持椅子",
+    "abstract": "離席直後の温度を空席に残す。",
+    "field": "椅子に関する装置又は付属具に関する。",
+    "background": "空席は徐々に室温に戻る。",
+    "problem": "座っていた痕跡のみを延長する。",
+    "solution": "座面温度を記録し離席後に追従する温調部を備える。",
+    "effect": "座っていた痕跡のみを延長することができる。",
+    "claims": [
+      "座面センサと、温調部とを備え、離席直後の温度を空席に残すように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7008"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "座面センサ"
+        },
+        {
+          "name": "温調部"
+        }
+      ]
+    },
+    "figureView": 6
+  },
+  {
+    "id": "free-7008",
+    "serial": 7008,
+    "kind": "model",
+    "classCode": "C03",
+    "subject": "椅子",
+    "title": "空席専用着席表示器",
+    "abstract": "空席時だけ着席表示を点灯する。",
+    "field": "椅子に関する装置又は付属具に関する。",
+    "background": "着席表示は利用中に点灯する。",
+    "problem": "空席を利用中として表示する。",
+    "solution": "荷重解除時に点灯する反転スイッチを備える。",
+    "effect": "空席を利用中として表示することができる。",
+    "claims": [
+      "荷重スイッチと、表示灯とを備え、空席時だけ着席表示を点灯するように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7009"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "荷重スイッチ"
+        },
+        {
+          "name": "表示灯"
+        }
+      ]
+    },
+    "figureView": 7
+  },
+  {
+    "id": "free-7009",
+    "serial": 7009,
+    "kind": "patent",
+    "classCode": "D04",
+    "subject": "椅子",
+    "title": "椅子方向原点復帰脚",
+    "abstract": "離席すると元の向きに戻る。",
+    "field": "椅子に関する装置又は付属具に関する。",
+    "background": "回転椅子は離席時の向きを保持する。",
+    "problem": "使用者による向きの変更を残さない。",
+    "solution": "離席時に回転軸を原点へ戻すばねを備える。",
+    "effect": "使用者による向きの変更を残さないことができる。",
+    "claims": [
+      "回転軸と、復帰ばねとを備え、離席すると元の向きに戻るように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7010"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "回転軸"
+        },
+        {
+          "name": "復帰ばね"
+        }
+      ]
+    },
+    "figureView": 8
+  },
+  {
+    "id": "free-7010",
+    "serial": 7010,
+    "kind": "model",
+    "classCode": "E05",
+    "subject": "椅子",
+    "title": "未使用背もたれ記録具",
+    "abstract": "背中が触れなかった領域だけを記録する。",
+    "field": "椅子に関する装置又は付属具に関する。",
+    "background": "背もたれは接触部を支持する。",
+    "problem": "支持に使われなかった領域を抽出する。",
+    "solution": "非接触区画だけを点灯する感圧格子を備える。",
+    "effect": "支持に使われなかった領域を抽出することができる。",
+    "claims": [
+      "感圧格子と、区画表示部とを備え、背中が触れなかった領域だけを記録するように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7011"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "感圧格子"
+        },
+        {
+          "name": "区画表示部"
+        }
+      ]
+    },
+    "figureView": 9
+  },
+  {
+    "id": "free-7011",
+    "serial": 7011,
+    "kind": "patent",
+    "classCode": "A01",
+    "subject": "椅子",
+    "title": "座面中央空席確保具",
+    "abstract": "座面の中央を常時空ける。",
+    "field": "椅子に関する装置又は付属具に関する。",
+    "background": "中央は通常の着席位置となる。",
+    "problem": "中央の空席を使用者から守る。",
+    "solution": "座面中央に固定した中空の占有枠を備える。",
+    "effect": "中央の空席を使用者から守ることができる。",
+    "claims": [
+      "占有枠と、座面固定部とを備え、座面の中央を常時空けるように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7012"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "占有枠"
+        },
+        {
+          "name": "座面固定部"
+        }
+      ]
+    },
+    "figureView": 10
+  },
+  {
+    "id": "free-7012",
+    "serial": 7012,
+    "kind": "model",
+    "classCode": "B02",
+    "subject": "椅子",
+    "title": "着席時間相殺計",
+    "abstract": "離席時に累計着席時間を減算する。",
+    "field": "椅子に関する装置又は付属具に関する。",
+    "background": "着席時間は累積する。",
+    "problem": "着席の実績を数値上残さない。",
+    "solution": "離席を検知して直前の時間を控除する計時器を備える。",
+    "effect": "着席の実績を数値上残さないことができる。",
+    "claims": [
+      "離席検知部と、計時器とを備え、離席時に累計着席時間を減算するように構成された装置。"
+    ],
+    "review": "記載された構成は既存の構成から容易に想到でき、無用性の進歩性を認めない。",
+    "verdict": "rejected",
+    "citations": [
+      "free-7007"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "離席検知部"
+        },
+        {
+          "name": "計時器"
+        }
+      ]
+    },
+    "figureView": 11
+  },
+  {
+    "id": "free-7013",
+    "serial": 7013,
+    "kind": "patent",
+    "classCode": "C03",
+    "subject": "時計",
+    "title": "秒針通過確認窓",
+    "abstract": "秒針が通過した直後だけ目盛を見せる。",
+    "field": "時計に関する装置又は付属具に関する。",
+    "background": "目盛は常時読める。",
+    "problem": "現在の秒針位置を読みにくくする。",
+    "solution": "秒針後方にのみ開口を持つ回転覆板を備える。",
+    "effect": "現在の秒針位置を読みにくくすることができる。",
+    "claims": [
+      "回転覆板と、開口とを備え、秒針が通過した直後だけ目盛を見せるように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7014"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "回転覆板"
+        },
+        {
+          "name": "開口"
+        }
+      ]
+    },
+    "figureView": 0
+  },
+  {
+    "id": "free-7014",
+    "serial": 7014,
+    "kind": "model",
+    "classCode": "D04",
+    "subject": "時計",
+    "title": "時刻差保存時計",
+    "abstract": "合わせる前の時刻差を別の針に残す。",
+    "field": "時計に関する装置又は付属具に関する。",
+    "background": "時刻合わせで差が解消する。",
+    "problem": "補正済みの誤差を引き続き観測する。",
+    "solution": "時刻修正量を保持する副針を備える。",
+    "effect": "補正済みの誤差を引き続き観測することができる。",
+    "claims": [
+      "修正軸と、副針とを備え、合わせる前の時刻差を別の針に残すように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7015"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "修正軸"
+        },
+        {
+          "name": "副針"
+        }
+      ]
+    },
+    "figureView": 1
+  },
+  {
+    "id": "free-7015",
+    "serial": 7015,
+    "kind": "patent",
+    "classCode": "E05",
+    "subject": "時計",
+    "title": "休止秒数加算時計",
+    "abstract": "停止していた秒数を停止中の表示に加算する。",
+    "field": "時計に関する装置又は付属具に関する。",
+    "background": "停止時の表示は固定される。",
+    "problem": "停止した時間を停止表示から読み取る。",
+    "solution": "独立した休止計時部と副表示器を備える。",
+    "effect": "停止した時間を停止表示から読み取ることができる。",
+    "claims": [
+      "休止計時部と、副表示器とを備え、停止していた秒数を停止中の表示に加算するように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7016"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "休止計時部"
+        },
+        {
+          "name": "副表示器"
+        }
+      ]
+    },
+    "figureView": 2
+  },
+  {
+    "id": "free-7016",
+    "serial": 7016,
+    "kind": "model",
+    "classCode": "A01",
+    "subject": "時計",
+    "title": "目盛間隔監査環",
+    "abstract": "時刻ではなく目盛の間隔を表示する。",
+    "field": "時計に関する装置又は付属具に関する。",
+    "background": "目盛は時刻読取に利用される。",
+    "problem": "時計の利用と無関係な校正を常時可能にする。",
+    "solution": "目盛間隔を指示する同心回転環を備える。",
+    "effect": "時計の利用と無関係な校正を常時可能にすることができる。",
+    "claims": [
+      "同心環と、指示片とを備え、時刻ではなく目盛の間隔を表示するように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7017"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "同心環"
+        },
+        {
+          "name": "指示片"
+        }
+      ]
+    },
+    "figureView": 3
+  },
+  {
+    "id": "free-7017",
+    "serial": 7017,
+    "kind": "patent",
+    "classCode": "B02",
+    "subject": "時計",
+    "title": "鳴動終了予告器",
+    "abstract": "鐘が鳴り終わった後に予告する。",
+    "field": "時計に関する装置又は付属具に関する。",
+    "background": "予告は鳴動前に行われる。",
+    "problem": "予告の先行性を排除する。",
+    "solution": "鳴動終了信号で予告札を出す機構を備える。",
+    "effect": "予告の先行性を排除することができる。",
+    "claims": [
+      "終了検知子と、予告札とを備え、鐘が鳴り終わった後に予告するように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7018"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "終了検知子"
+        },
+        {
+          "name": "予告札"
+        }
+      ]
+    },
+    "figureView": 4
+  },
+  {
+    "id": "free-7018",
+    "serial": 7018,
+    "kind": "model",
+    "classCode": "C03",
+    "subject": "時計",
+    "title": "日付変更保留時計",
+    "abstract": "翌日の日付を前日のまま保つ。",
+    "field": "時計に関する装置又は付属具に関する。",
+    "background": "日付は深夜に更新される。",
+    "problem": "前日を表示上で維持する。",
+    "solution": "日送り歯車を一日だけ離脱させる爪を備える。",
+    "effect": "前日を表示上で維持することができる。",
+    "claims": [
+      "日送り歯車と、離脱爪とを備え、翌日の日付を前日のまま保つように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7013"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "日送り歯車"
+        },
+        {
+          "name": "離脱爪"
+        }
+      ]
+    },
+    "figureView": 5
+  },
+  {
+    "id": "free-7019",
+    "serial": 7019,
+    "kind": "patent",
+    "classCode": "D04",
+    "subject": "コップ",
+    "title": "飲用前水位復元杯",
+    "abstract": "飲む前の水位を目印に保持する。",
+    "field": "コップに関する装置又は付属具に関する。",
+    "background": "飲用すると液面が低下する。",
+    "problem": "空になった杯に元の水位を残す。",
+    "solution": "最高水位に係止する浮子環を備える。",
+    "effect": "空になった杯に元の水位を残すことができる。",
+    "claims": [
+      "浮子環と、係止爪とを備え、飲む前の水位を目印に保持するように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7020"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "浮子環"
+        },
+        {
+          "name": "係止爪"
+        }
+      ]
+    },
+    "figureView": 6
+  },
+  {
+    "id": "free-7020",
+    "serial": 7020,
+    "kind": "model",
+    "classCode": "E05",
+    "subject": "コップ",
+    "title": "口縁未接触領域表示杯",
+    "abstract": "口が触れなかった縁を表示する。",
+    "field": "コップに関する装置又は付属具に関する。",
+    "background": "口縁は飲用に利用される。",
+    "problem": "未使用の周縁を観測する。",
+    "solution": "接触した区画だけ消灯する周縁表示部を備える。",
+    "effect": "未使用の周縁を観測することができる。",
+    "claims": [
+      "接触区画と、表示部とを備え、口が触れなかった縁を表示するように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7021"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "接触区画"
+        },
+        {
+          "name": "表示部"
+        }
+      ]
+    },
+    "figureView": 7
+  },
+  {
+    "id": "free-7021",
+    "serial": 7021,
+    "kind": "patent",
+    "classCode": "A01",
+    "subject": "コップ",
+    "title": "空杯専用蓋",
+    "abstract": "空のときだけ閉じられる蓋。",
+    "field": "コップに関する装置又は付属具に関する。",
+    "background": "蓋は内容物を保護する。",
+    "problem": "保護対象がない場合にのみ閉じる。",
+    "solution": "液面検知浮子で蓋の係止を阻止する機構を備える。",
+    "effect": "保護対象がない場合にのみ閉じることができる。",
+    "claims": [
+      "浮子と、係止部とを備え、空のときだけ閉じられる蓋ように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7022"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "浮子"
+        },
+        {
+          "name": "係止部"
+        }
+      ]
+    },
+    "figureView": 8
+  },
+  {
+    "id": "free-7022",
+    "serial": 7022,
+    "kind": "model",
+    "classCode": "B02",
+    "subject": "コップ",
+    "title": "滴下位置記憶受皿",
+    "abstract": "落ちなかった水滴の位置を印す。",
+    "field": "コップに関する装置又は付属具に関する。",
+    "background": "受皿は落ちた滴を受ける。",
+    "problem": "滴下の不在を記録する。",
+    "solution": "乾燥区画にのみ印を付ける湿度表示盤を備える。",
+    "effect": "滴下の不在を記録することができる。",
+    "claims": [
+      "湿度検知区画と、表示盤とを備え、落ちなかった水滴の位置を印すように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7023"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "湿度検知区画"
+        },
+        {
+          "name": "表示盤"
+        }
+      ]
+    },
+    "figureView": 9
+  },
+  {
+    "id": "free-7023",
+    "serial": 7023,
+    "kind": "patent",
+    "classCode": "C03",
+    "subject": "コップ",
+    "title": "把手反対側把持誘導杯",
+    "abstract": "把手と反対側へ手を誘導する。",
+    "field": "コップに関する装置又は付属具に関する。",
+    "background": "把手は把持を容易にする。",
+    "problem": "把手の利用率を低下させる。",
+    "solution": "把手の対向位置に触覚誘導突起を設ける構成を備える。",
+    "effect": "把手の利用率を低下させることができる。",
+    "claims": [
+      "把手と、誘導突起とを備え、把手と反対側へ手を誘導するように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7024"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "把手"
+        },
+        {
+          "name": "誘導突起"
+        }
+      ]
+    },
+    "figureView": 10
+  },
+  {
+    "id": "free-7024",
+    "serial": 7024,
+    "kind": "model",
+    "classCode": "D04",
+    "subject": "コップ",
+    "title": "残量読取後遮蔽杯",
+    "abstract": "水位を見た直後に隠す。",
+    "field": "コップに関する装置又は付属具に関する。",
+    "background": "透明杯は残量を継続観測できる。",
+    "problem": "再確認を妨げる。",
+    "solution": "傾斜操作で液面前に移動する遮蔽板を備える。",
+    "effect": "再確認を妨げることができる。",
+    "claims": [
+      "傾斜検知部と、遮蔽板とを備え、水位を見た直後に隠すように構成された装置。"
+    ],
+    "review": "記載された構成は既存の構成から容易に想到でき、無用性の進歩性を認めない。",
+    "verdict": "rejected",
+    "citations": [
+      "free-7019"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "傾斜検知部"
+        },
+        {
+          "name": "遮蔽板"
+        }
+      ]
+    },
+    "figureView": 11
+  },
+  {
+    "id": "free-7025",
+    "serial": 7025,
+    "kind": "patent",
+    "classCode": "E05",
+    "subject": "靴",
+    "title": "未踏領域記録靴",
+    "abstract": "靴底の接地しなかった部分を記録する。",
+    "field": "靴に関する装置又は付属具に関する。",
+    "background": "靴底は接地領域を支持する。",
+    "problem": "歩行に使われなかった面積を測る。",
+    "solution": "非接地格子を保存する圧力検知底を備える。",
+    "effect": "歩行に使われなかった面積を測ることができる。",
+    "claims": [
+      "圧力検知底と、記録部とを備え、靴底の接地しなかった部分を記録するように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7026"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "圧力検知底"
+        },
+        {
+          "name": "記録部"
+        }
+      ]
+    },
+    "figureView": 0
+  },
+  {
+    "id": "free-7026",
+    "serial": 7026,
+    "kind": "model",
+    "classCode": "A01",
+    "subject": "靴",
+    "title": "脱靴方向固定器",
+    "abstract": "脱いだ向きを床に記録する。",
+    "field": "靴に関する装置又は付属具に関する。",
+    "background": "靴は置き直されると向きが変わる。",
+    "problem": "置き直す前の方向を保持する。",
+    "solution": "靴の離脱時に方位環を固定する台を備える。",
+    "effect": "置き直す前の方向を保持することができる。",
+    "claims": [
+      "方位環と、固定台とを備え、脱いだ向きを床に記録するように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7027"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "方位環"
+        },
+        {
+          "name": "固定台"
+        }
+      ]
+    },
+    "figureView": 1
+  },
+  {
+    "id": "free-7027",
+    "serial": 7027,
+    "kind": "patent",
+    "classCode": "B02",
+    "subject": "靴",
+    "title": "予備靴紐拘束具",
+    "abstract": "結ばない予備紐を結束する。",
+    "field": "靴に関する装置又は付属具に関する。",
+    "background": "予備紐は交換用に保管される。",
+    "problem": "交換前の予備状態を固定する。",
+    "solution": "予備紐の両端を閉じ込める留め具を備える。",
+    "effect": "交換前の予備状態を固定することができる。",
+    "claims": [
+      "留め具と、紐収容部とを備え、結ばない予備紐を結束するように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7028"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "留め具"
+        },
+        {
+          "name": "紐収容部"
+        }
+      ]
+    },
+    "figureView": 2
+  },
+  {
+    "id": "free-7028",
+    "serial": 7028,
+    "kind": "model",
+    "classCode": "C03",
+    "subject": "靴",
+    "title": "歩行終了足跡相殺靴",
+    "abstract": "歩行後に足跡の数を相殺する。",
+    "field": "靴に関する装置又は付属具に関する。",
+    "background": "歩数は移動距離とともに増える。",
+    "problem": "移動記録の累積を防ぐ。",
+    "solution": "脱靴時に直前の歩数を引く計数器を備える。",
+    "effect": "移動記録の累積を防ぐことができる。",
+    "claims": [
+      "脱靴検知子と、計数器とを備え、歩行後に足跡の数を相殺するように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7029"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "脱靴検知子"
+        },
+        {
+          "name": "計数器"
+        }
+      ]
+    },
+    "figureView": 3
+  },
+  {
+    "id": "free-7029",
+    "serial": 7029,
+    "kind": "patent",
+    "classCode": "D04",
+    "subject": "靴",
+    "title": "左右未交換確認札",
+    "abstract": "左右を入れ替えなかったことを記録する。",
+    "field": "靴に関する装置又は付属具に関する。",
+    "background": "左右の区別は外形で判断できる。",
+    "problem": "外形で判明する事実を別途証明する。",
+    "solution": "左右照合時に同一番号を発行する札を備える。",
+    "effect": "外形で判明する事実を別途証明することができる。",
+    "claims": [
+      "照合部と、確認札とを備え、左右を入れ替えなかったことを記録するように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7030"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "照合部"
+        },
+        {
+          "name": "確認札"
+        }
+      ]
+    },
+    "figureView": 4
+  },
+  {
+    "id": "free-7030",
+    "serial": 7030,
+    "kind": "model",
+    "classCode": "E05",
+    "subject": "靴",
+    "title": "靴底摩耗位置保存板",
+    "abstract": "摩耗前の輪郭を靴底に残す。",
+    "field": "靴に関する装置又は付属具に関する。",
+    "background": "摩耗により形状が変わる。",
+    "problem": "消失した形状を現在形状から区別して保持する。",
+    "solution": "摩耗前の輪郭を転写した薄板を備える。",
+    "effect": "消失した形状を現在形状から区別して保持することができる。",
+    "claims": [
+      "輪郭板と、靴底とを備え、摩耗前の輪郭を靴底に残すように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7025"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "輪郭板"
+        },
+        {
+          "name": "靴底"
+        }
+      ]
+    },
+    "figureView": 5
+  },
+  {
+    "id": "free-7031",
+    "serial": 7031,
+    "kind": "patent",
+    "classCode": "A01",
+    "subject": "扉",
+    "title": "未開扉回数計",
+    "abstract": "開けなかった操作だけを数える。",
+    "field": "扉に関する装置又は付属具に関する。",
+    "background": "開扉回数は利用実績となる。",
+    "problem": "利用されなかった要求を計数する。",
+    "solution": "把手操作と開扉検知の差を計数する回路を備える。",
+    "effect": "利用されなかった要求を計数することができる。",
+    "claims": [
+      "把手検知部と、差分計数部とを備え、開けなかった操作だけを数えるように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7032"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "把手検知部"
+        },
+        {
+          "name": "差分計数部"
+        }
+      ]
+    },
+    "figureView": 6
+  },
+  {
+    "id": "free-7032",
+    "serial": 7032,
+    "kind": "model",
+    "classCode": "B02",
+    "subject": "扉",
+    "title": "閉扉後開角表示器",
+    "abstract": "閉じた後も直前の開角を示す。",
+    "field": "扉に関する装置又は付属具に関する。",
+    "background": "開角は閉扉で零になる。",
+    "problem": "過去の開角を閉扉中に表示する。",
+    "solution": "最大開角で係止する指針を備える。",
+    "effect": "過去の開角を閉扉中に表示することができる。",
+    "claims": [
+      "角度軸と、係止指針とを備え、閉じた後も直前の開角を示すように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7033"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "角度軸"
+        },
+        {
+          "name": "係止指針"
+        }
+      ]
+    },
+    "figureView": 7
+  },
+  {
+    "id": "free-7033",
+    "serial": 7033,
+    "kind": "patent",
+    "classCode": "C03",
+    "subject": "扉",
+    "title": "通過前後同位置案内板",
+    "abstract": "通過後も元の部屋を指す。",
+    "field": "扉に関する装置又は付属具に関する。",
+    "background": "案内は現在位置に応じて変わる。",
+    "problem": "通過した方向の認識を更新させない。",
+    "solution": "扉の回転と逆方向に回る案内板を備える。",
+    "effect": "通過した方向の認識を更新させないことができる。",
+    "claims": [
+      "案内板と、逆転歯車とを備え、通過後も元の部屋を指すように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7034"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "案内板"
+        },
+        {
+          "name": "逆転歯車"
+        }
+      ]
+    },
+    "figureView": 8
+  },
+  {
+    "id": "free-7034",
+    "serial": 7034,
+    "kind": "model",
+    "classCode": "D04",
+    "subject": "扉",
+    "title": "予備取手未使用保護具",
+    "abstract": "使わない取手だけを覆う。",
+    "field": "扉に関する装置又は付属具に関する。",
+    "background": "取手は操作に利用される。",
+    "problem": "予備取手の未使用状態を維持する。",
+    "solution": "取手の握り空間を塞ぐ着脱枠を備える。",
+    "effect": "予備取手の未使用状態を維持することができる。",
+    "claims": [
+      "着脱枠と、予備取手とを備え、使わない取手だけを覆うように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7035"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "着脱枠"
+        },
+        {
+          "name": "予備取手"
+        }
+      ]
+    },
+    "figureView": 9
+  },
+  {
+    "id": "free-7035",
+    "serial": 7035,
+    "kind": "patent",
+    "classCode": "E05",
+    "subject": "扉",
+    "title": "ノック残響記録板",
+    "abstract": "開扉後もノック音を再生する。",
+    "field": "扉に関する装置又は付属具に関する。",
+    "background": "ノックは開扉要求を伝える。",
+    "problem": "要求解消後も要求を反復する。",
+    "solution": "開扉を検知して録音を再生する部材を備える。",
+    "effect": "要求解消後も要求を反復することができる。",
+    "claims": [
+      "開扉検知部と、再生部とを備え、開扉後もノック音を再生するように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7036"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "開扉検知部"
+        },
+        {
+          "name": "再生部"
+        }
+      ]
+    },
+    "figureView": 10
+  },
+  {
+    "id": "free-7036",
+    "serial": 7036,
+    "kind": "model",
+    "classCode": "A01",
+    "subject": "扉",
+    "title": "通過完了後許可札",
+    "abstract": "通過してから通過を許可する。",
+    "field": "扉に関する装置又は付属具に関する。",
+    "background": "通過許可は事前に示される。",
+    "problem": "事後承認を機械化する。",
+    "solution": "通過検知後に許可札を突出させる機構を備える。",
+    "effect": "事後承認を機械化することができる。",
+    "claims": [
+      "通過検知子と、許可札とを備え、通過してから通過を許可するように構成された装置。"
+    ],
+    "review": "記載された構成は既存の構成から容易に想到でき、無用性の進歩性を認めない。",
+    "verdict": "rejected",
+    "citations": [
+      "free-7031"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "通過検知子"
+        },
+        {
+          "name": "許可札"
+        }
+      ]
+    },
+    "figureView": 11
+  },
+  {
+    "id": "free-7037",
+    "serial": 7037,
+    "kind": "patent",
+    "classCode": "B02",
+    "subject": "机",
+    "title": "未使用面積確保机",
+    "abstract": "空いている机面を占有枠で保つ。",
+    "field": "机に関する装置又は付属具に関する。",
+    "background": "空き面は作業に使える。",
+    "problem": "作業用の空き面を使用不能にする。",
+    "solution": "机上に固定する中空枠を備える。",
+    "effect": "作業用の空き面を使用不能にすることができる。",
+    "claims": [
+      "中空枠と、机面とを備え、空いている机面を占有枠で保つように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7038"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "中空枠"
+        },
+        {
+          "name": "机面"
+        }
+      ]
+    },
+    "figureView": 0
+  },
+  {
+    "id": "free-7038",
+    "serial": 7038,
+    "kind": "model",
+    "classCode": "C03",
+    "subject": "机",
+    "title": "作業終了時散乱復元机",
+    "abstract": "片付け前の配置を表示する。",
+    "field": "机に関する装置又は付属具に関する。",
+    "background": "片付け後は机面が空く。",
+    "problem": "散乱の履歴を視覚的に保持する。",
+    "solution": "片付け前の位置を記録する投影器を備える。",
+    "effect": "散乱の履歴を視覚的に保持することができる。",
+    "claims": [
+      "撮像部と、投影部とを備え、片付け前の配置を表示するように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7039"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "撮像部"
+        },
+        {
+          "name": "投影部"
+        }
+      ]
+    },
+    "figureView": 1
+  },
+  {
+    "id": "free-7039",
+    "serial": 7039,
+    "kind": "patent",
+    "classCode": "D04",
+    "subject": "机",
+    "title": "引出未収納品照合器",
+    "abstract": "入れなかった品目を引出に表示する。",
+    "field": "机に関する装置又は付属具に関する。",
+    "background": "収納品の一覧は現物に対応する。",
+    "problem": "未収納品を照合対象として残す。",
+    "solution": "未収納札を保持する引出内の溝を備える。",
+    "effect": "未収納品を照合対象として残すことができる。",
+    "claims": [
+      "保持溝と、未収納札とを備え、入れなかった品目を引出に表示するように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7040"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "保持溝"
+        },
+        {
+          "name": "未収納札"
+        }
+      ]
+    },
+    "figureView": 2
+  },
+  {
+    "id": "free-7040",
+    "serial": 7040,
+    "kind": "model",
+    "classCode": "E05",
+    "subject": "机",
+    "title": "筆記姿勢終了後補正机",
+    "abstract": "作業終了後だけ机の角度を補正する。",
+    "field": "机に関する装置又は付属具に関する。",
+    "background": "作業中に角度を調整する。",
+    "problem": "補正が作業に影響しないようにする。",
+    "solution": "離席を検知して天板を傾ける軸を備える。",
+    "effect": "補正が作業に影響しないようにすることができる。",
+    "claims": [
+      "離席検知部と、傾斜軸とを備え、作業終了後だけ机の角度を補正するように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7041"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "離席検知部"
+        },
+        {
+          "name": "傾斜軸"
+        }
+      ]
+    },
+    "figureView": 3
+  },
+  {
+    "id": "free-7041",
+    "serial": 7041,
+    "kind": "patent",
+    "classCode": "A01",
+    "subject": "机",
+    "title": "空引出重量表示器",
+    "abstract": "何も入っていない引出の重量を表示する。",
+    "field": "机に関する装置又は付属具に関する。",
+    "background": "秤は内容物の重量を示す。",
+    "problem": "容器重量だけを継続表示する。",
+    "solution": "空荷時にのみ計測値を出す秤を備える。",
+    "effect": "容器重量だけを継続表示することができる。",
+    "claims": [
+      "荷重検知部と、表示部とを備え、何も入っていない引出の重量を表示するように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7042"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "荷重検知部"
+        },
+        {
+          "name": "表示部"
+        }
+      ]
+    },
+    "figureView": 4
+  },
+  {
+    "id": "free-7042",
+    "serial": 7042,
+    "kind": "model",
+    "classCode": "B02",
+    "subject": "机",
+    "title": "机上境界移動防止線",
+    "abstract": "動かせる物の置かれない境界だけを固定する。",
+    "field": "机に関する装置又は付属具に関する。",
+    "background": "机面は自由に使用できる。",
+    "problem": "空間上の境界を物理的に維持する。",
+    "solution": "机面に係止する細長い境界板を備える。",
+    "effect": "空間上の境界を物理的に維持することができる。",
+    "claims": [
+      "境界板と、係止具とを備え、動かせる物の置かれない境界だけを固定するように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7037"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "境界板"
+        },
+        {
+          "name": "係止具"
+        }
+      ]
+    },
+    "figureView": 5
+  },
+  {
+    "id": "free-7043",
+    "serial": 7043,
+    "kind": "patent",
+    "classCode": "C03",
+    "subject": "電話",
+    "title": "不在着信無音再生器",
+    "abstract": "不在着信時の無音を再生する。",
+    "field": "電話に関する装置又は付属具に関する。",
+    "background": "着信履歴は通知を記録する。",
+    "problem": "聞かなかった時間の静けさを再現する。",
+    "solution": "不在時間に応じ無音区間を出力する計時器を備える。",
+    "effect": "聞かなかった時間の静けさを再現することができる。",
+    "claims": [
+      "着信記録部と、無音出力部とを備え、不在着信時の無音を再生するように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7044"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "着信記録部"
+        },
+        {
+          "name": "無音出力部"
+        }
+      ]
+    },
+    "figureView": 6
+  },
+  {
+    "id": "free-7044",
+    "serial": 7044,
+    "kind": "model",
+    "classCode": "D04",
+    "subject": "電話",
+    "title": "通話終了後応答器",
+    "abstract": "切断後に応答音を出す。",
+    "field": "電話に関する装置又は付属具に関する。",
+    "background": "応答音は接続時に出る。",
+    "problem": "通話終了後に応答の事実を告知する。",
+    "solution": "切断信号に連動する応答音回路を備える。",
+    "effect": "通話終了後に応答の事実を告知することができる。",
+    "claims": [
+      "切断検知部と、発音部とを備え、切断後に応答音を出すように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7045"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "切断検知部"
+        },
+        {
+          "name": "発音部"
+        }
+      ]
+    },
+    "figureView": 7
+  },
+  {
+    "id": "free-7045",
+    "serial": 7045,
+    "kind": "patent",
+    "classCode": "E05",
+    "subject": "電話",
+    "title": "未入力番号保存器",
+    "abstract": "押されなかった数字を記録する。",
+    "field": "電話に関する装置又は付属具に関する。",
+    "background": "番号入力は押された数字を記録する。",
+    "problem": "入力されない数字を履歴化する。",
+    "solution": "入力集合の補集合を表示する記録部を備える。",
+    "effect": "入力されない数字を履歴化することができる。",
+    "claims": [
+      "入力検知部と、記録部とを備え、押されなかった数字を記録するように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7046"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "入力検知部"
+        },
+        {
+          "name": "記録部"
+        }
+      ]
+    },
+    "figureView": 8
+  },
+  {
+    "id": "free-7046",
+    "serial": 7046,
+    "kind": "model",
+    "classCode": "A01",
+    "subject": "電話",
+    "title": "発信取消確認発信器",
+    "abstract": "取消した発信の確認だけを発信する。",
+    "field": "電話に関する装置又は付属具に関する。",
+    "background": "取消操作は通信を止める。",
+    "problem": "取消の事実を通信として残す。",
+    "solution": "取消時に確認信号を出す局所回路を備える。",
+    "effect": "取消の事実を通信として残すことができる。",
+    "claims": [
+      "取消スイッチと、確認回路とを備え、取消した発信の確認だけを発信するように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7047"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "取消スイッチ"
+        },
+        {
+          "name": "確認回路"
+        }
+      ]
+    },
+    "figureView": 9
+  },
+  {
+    "id": "free-7047",
+    "serial": 7047,
+    "kind": "patent",
+    "classCode": "B02",
+    "subject": "電話",
+    "title": "呼出音終了待機器",
+    "abstract": "呼出音が止んだ後に待機を始める。",
+    "field": "電話に関する装置又は付属具に関する。",
+    "background": "待機は呼出中に行う。",
+    "problem": "応答可能な時間を待機対象から除く。",
+    "solution": "鳴動終了を検知する待機表示部を備える。",
+    "effect": "応答可能な時間を待機対象から除くことができる。",
+    "claims": [
+      "鳴動検知部と、待機表示部とを備え、呼出音が止んだ後に待機を始めるように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7048"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "鳴動検知部"
+        },
+        {
+          "name": "待機表示部"
+        }
+      ]
+    },
+    "figureView": 10
+  },
+  {
+    "id": "free-7048",
+    "serial": 7048,
+    "kind": "model",
+    "classCode": "C03",
+    "subject": "電話",
+    "title": "受話器未使用姿勢保持台",
+    "abstract": "置かれたままの受話器の姿勢を固定する。",
+    "field": "電話に関する装置又は付属具に関する。",
+    "background": "受話器は通話時に持ち上げる。",
+    "problem": "未使用状態を機械的に維持する。",
+    "solution": "受話器上部を覆う可動拘束環を備える。",
+    "effect": "未使用状態を機械的に維持することができる。",
+    "claims": [
+      "拘束環と、受話台とを備え、置かれたままの受話器の姿勢を固定するように構成された装置。"
+    ],
+    "review": "記載された構成は既存の構成から容易に想到でき、無用性の進歩性を認めない。",
+    "verdict": "rejected",
+    "citations": [
+      "free-7043"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "拘束環"
+        },
+        {
+          "name": "受話台"
+        }
+      ]
+    },
+    "figureView": 11
+  },
+  {
+    "id": "free-7049",
+    "serial": 7049,
+    "kind": "patent",
+    "classCode": "D04",
+    "subject": "傘立て",
+    "title": "雨天空席優先傘立て",
+    "abstract": "雨天だけ空席を確保する。",
+    "field": "傘立てに関する装置又は付属具に関する。",
+    "background": "雨天時は傘立て需要が増える。",
+    "problem": "利用が必要な日に空席を守る。",
+    "solution": "雨滴センサで穴を閉じる蓋を備える。",
+    "effect": "利用が必要な日に空席を守ることができる。",
+    "claims": [
+      "雨滴センサと、閉鎖蓋とを備え、雨天だけ空席を確保するように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7050"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "雨滴センサ"
+        },
+        {
+          "name": "閉鎖蓋"
+        }
+      ]
+    },
+    "figureView": 0
+  },
+  {
+    "id": "free-7050",
+    "serial": 7050,
+    "kind": "model",
+    "classCode": "E05",
+    "subject": "傘立て",
+    "title": "持帰り済傘位置表示器",
+    "abstract": "持ち帰った傘の位置を表示する。",
+    "field": "傘立てに関する装置又は付属具に関する。",
+    "background": "空いた場所は次の利用に供される。",
+    "problem": "過去の占有場所を表示上保持する。",
+    "solution": "抜去時に点灯する位置灯を備える。",
+    "effect": "過去の占有場所を表示上保持することができる。",
+    "claims": [
+      "抜去検知子と、位置灯とを備え、持ち帰った傘の位置を表示するように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7051"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "抜去検知子"
+        },
+        {
+          "name": "位置灯"
+        }
+      ]
+    },
+    "figureView": 1
+  },
+  {
+    "id": "free-7051",
+    "serial": 7051,
+    "kind": "patent",
+    "classCode": "A01",
+    "subject": "傘立て",
+    "title": "傘先端非接地受皿",
+    "abstract": "傘先端を受皿から浮かす。",
+    "field": "傘立てに関する装置又は付属具に関する。",
+    "background": "受皿は傘先端から滴る水を受ける。",
+    "problem": "傘の支持と受皿の接触を切り離す。",
+    "solution": "中間部に係止する吊り輪を備える。",
+    "effect": "傘の支持と受皿の接触を切り離すことができる。",
+    "claims": [
+      "吊り輪と、受皿とを備え、傘先端を受皿から浮かすように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7052"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "吊り輪"
+        },
+        {
+          "name": "受皿"
+        }
+      ]
+    },
+    "figureView": 2
+  },
+  {
+    "id": "free-7052",
+    "serial": 7052,
+    "kind": "model",
+    "classCode": "B02",
+    "subject": "傘立て",
+    "title": "未使用穴直径測定具",
+    "abstract": "傘が入っていない穴だけを測る。",
+    "field": "傘立てに関する装置又は付属具に関する。",
+    "background": "穴の径は収納可否の判断に使う。",
+    "problem": "収納後に不要になる測定を繰り返す。",
+    "solution": "空穴にだけ挿入できる測定栓を備える。",
+    "effect": "収納後に不要になる測定を繰り返すことができる。",
+    "claims": [
+      "測定栓と、径指示部とを備え、傘が入っていない穴だけを測るように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7053"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "測定栓"
+        },
+        {
+          "name": "径指示部"
+        }
+      ]
+    },
+    "figureView": 3
+  },
+  {
+    "id": "free-7053",
+    "serial": 7053,
+    "kind": "patent",
+    "classCode": "C03",
+    "subject": "傘立て",
+    "title": "降雨終了後排水器",
+    "abstract": "雨が止んでから受皿を排水する。",
+    "field": "傘立てに関する装置又は付属具に関する。",
+    "background": "水は溜まり次第排出できる。",
+    "problem": "降雨中の排水を保留する。",
+    "solution": "乾燥検知で開く排水弁を備える。",
+    "effect": "降雨中の排水を保留することができる。",
+    "claims": [
+      "乾燥検知部と、排水弁とを備え、雨が止んでから受皿を排水するように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7054"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "乾燥検知部"
+        },
+        {
+          "name": "排水弁"
+        }
+      ]
+    },
+    "figureView": 4
+  },
+  {
+    "id": "free-7054",
+    "serial": 7054,
+    "kind": "model",
+    "classCode": "D04",
+    "subject": "傘立て",
+    "title": "空傘立て使用証明札",
+    "abstract": "空の傘立てに使用証明を付す。",
+    "field": "傘立てに関する装置又は付属具に関する。",
+    "background": "使用証明は傘の収納で生じる。",
+    "problem": "現物の不在と証明を両立させる。",
+    "solution": "空荷時に発行される証明札を備える。",
+    "effect": "現物の不在と証明を両立させることができる。",
+    "claims": [
+      "空荷検知部と、証明札とを備え、空の傘立てに使用証明を付すように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7049"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "空荷検知部"
+        },
+        {
+          "name": "証明札"
+        }
+      ]
+    },
+    "figureView": 5
+  },
+  {
+    "id": "free-7055",
+    "serial": 7055,
+    "kind": "patent",
+    "classCode": "E05",
+    "subject": "電卓",
+    "title": "入力桁数相殺電卓",
+    "abstract": "計算後に入力桁数を零に戻す。",
+    "field": "電卓に関する装置又は付属具に関する。",
+    "background": "入力桁数は操作履歴となる。",
+    "problem": "計算に要した操作量を残さない。",
+    "solution": "等号操作で桁数を控除する計数部を備える。",
+    "effect": "計算に要した操作量を残さないことができる。",
+    "claims": [
+      "等号キーと、桁数計数部とを備え、計算後に入力桁数を零に戻すように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7056"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "等号キー"
+        },
+        {
+          "name": "桁数計数部"
+        }
+      ]
+    },
+    "figureView": 6
+  },
+  {
+    "id": "free-7056",
+    "serial": 7056,
+    "kind": "model",
+    "classCode": "A01",
+    "subject": "電卓",
+    "title": "演算結果裏面表示器",
+    "abstract": "答えを裏面にだけ表示する。",
+    "field": "電卓に関する装置又は付属具に関する。",
+    "background": "結果は操作面に表示される。",
+    "problem": "入力姿勢のまま答えを確認できなくする。",
+    "solution": "筐体背面に置く表示器を備える。",
+    "effect": "入力姿勢のまま答えを確認できなくすることができる。",
+    "claims": [
+      "演算部と、背面表示器とを備え、答えを裏面にだけ表示するように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7057"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "演算部"
+        },
+        {
+          "name": "背面表示器"
+        }
+      ]
+    },
+    "figureView": 7
+  },
+  {
+    "id": "free-7057",
+    "serial": 7057,
+    "kind": "patent",
+    "classCode": "B02",
+    "subject": "電卓",
+    "title": "未押下キー照合板",
+    "abstract": "押さなかったキーを点灯する。",
+    "field": "電卓に関する装置又は付属具に関する。",
+    "background": "キー入力は押下されたものを示す。",
+    "problem": "計算に関与しないキーを表示する。",
+    "solution": "非押下状態で点灯するキー格子を備える。",
+    "effect": "計算に関与しないキーを表示することができる。",
+    "claims": [
+      "キー格子と、点灯回路とを備え、押さなかったキーを点灯するように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7058"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "キー格子"
+        },
+        {
+          "name": "点灯回路"
+        }
+      ]
+    },
+    "figureView": 8
+  },
+  {
+    "id": "free-7058",
+    "serial": 7058,
+    "kind": "model",
+    "classCode": "C03",
+    "subject": "電卓",
+    "title": "小数点位置保留器",
+    "abstract": "次の計算に前回の小数点位置を残す。",
+    "field": "電卓に関する装置又は付属具に関する。",
+    "background": "小数点位置は結果に応じて決まる。",
+    "problem": "結果と表示位置を切り離す。",
+    "solution": "前回位置を固定する副表示片を備える。",
+    "effect": "結果と表示位置を切り離すことができる。",
+    "claims": [
+      "位置記憶部と、副表示片とを備え、次の計算に前回の小数点位置を残すように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7059"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "位置記憶部"
+        },
+        {
+          "name": "副表示片"
+        }
+      ]
+    },
+    "figureView": 9
+  },
+  {
+    "id": "free-7059",
+    "serial": 7059,
+    "kind": "patent",
+    "classCode": "D04",
+    "subject": "電卓",
+    "title": "零入力確認電卓",
+    "abstract": "零を入力しなかった計算を確認する。",
+    "field": "電卓に関する装置又は付属具に関する。",
+    "background": "入力の有無は履歴から確認できる。",
+    "problem": "零の不在だけを別途証明する。",
+    "solution": "零キー未押下を記録する確認回路を備える。",
+    "effect": "零の不在だけを別途証明することができる。",
+    "claims": [
+      "零キーと、確認回路とを備え、零を入力しなかった計算を確認するように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7060"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "零キー"
+        },
+        {
+          "name": "確認回路"
+        }
+      ]
+    },
+    "figureView": 10
+  },
+  {
+    "id": "free-7060",
+    "serial": 7060,
+    "kind": "model",
+    "classCode": "E05",
+    "subject": "電卓",
+    "title": "消去前数値退避窓",
+    "abstract": "消去した数値を別窓に残す。",
+    "field": "電卓に関する装置又は付属具に関する。",
+    "background": "消去で表示内容は失われる。",
+    "problem": "消去の結果を別表示で取り消す。",
+    "solution": "消去信号で直前の値を転写する副窓を備える。",
+    "effect": "消去の結果を別表示で取り消すことができる。",
+    "claims": [
+      "消去キーと、副窓とを備え、消去した数値を別窓に残すように構成された装置。"
+    ],
+    "review": "記載された構成は既存の構成から容易に想到でき、無用性の進歩性を認めない。",
+    "verdict": "rejected",
+    "citations": [
+      "free-7055"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "消去キー"
+        },
+        {
+          "name": "副窓"
+        }
+      ]
+    },
+    "figureView": 11
+  },
+  {
+    "id": "free-7061",
+    "serial": 7061,
+    "kind": "patent",
+    "classCode": "A01",
+    "subject": "郵便",
+    "title": "未投函印字封筒",
+    "abstract": "投函していないことを封筒に記す。",
+    "field": "郵便に関する装置又は付属具に関する。",
+    "background": "消印は投函後に付される。",
+    "problem": "未投函状態を印字で確認する。",
+    "solution": "投函口に通らない印字用台座を備える。",
+    "effect": "未投函状態を印字で確認することができる。",
+    "claims": [
+      "印字台座と、封筒保持部とを備え、投函していないことを封筒に記すように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7062"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "印字台座"
+        },
+        {
+          "name": "封筒保持部"
+        }
+      ]
+    },
+    "figureView": 0
+  },
+  {
+    "id": "free-7062",
+    "serial": 7062,
+    "kind": "model",
+    "classCode": "B02",
+    "subject": "郵便",
+    "title": "開封後封緘確認器",
+    "abstract": "開封後に封緘の状態を確認する。",
+    "field": "郵便に関する装置又は付属具に関する。",
+    "background": "封緘は開封前に確認できる。",
+    "problem": "確認時には封緘が存在しないようにする。",
+    "solution": "切断した封緘片を照合する枠を備える。",
+    "effect": "確認時には封緘が存在しないようにすることができる。",
+    "claims": [
+      "照合枠と、封緘片とを備え、開封後に封緘の状態を確認するように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7063"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "照合枠"
+        },
+        {
+          "name": "封緘片"
+        }
+      ]
+    },
+    "figureView": 1
+  },
+  {
+    "id": "free-7063",
+    "serial": 7063,
+    "kind": "patent",
+    "classCode": "C03",
+    "subject": "郵便",
+    "title": "宛先未記入領域保持具",
+    "abstract": "宛先欄を空白に保つ。",
+    "field": "郵便に関する装置又は付属具に関する。",
+    "background": "宛先欄は配達先を記入する。",
+    "problem": "配達先の記入を物理的に阻む。",
+    "solution": "宛先欄に固定する透明覆板を備える。",
+    "effect": "配達先の記入を物理的に阻むことができる。",
+    "claims": [
+      "透明覆板と、固定爪とを備え、宛先欄を空白に保つように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7064"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "透明覆板"
+        },
+        {
+          "name": "固定爪"
+        }
+      ]
+    },
+    "figureView": 2
+  },
+  {
+    "id": "free-7064",
+    "serial": 7064,
+    "kind": "model",
+    "classCode": "D04",
+    "subject": "郵便",
+    "title": "配達後経路予告票",
+    "abstract": "配達終了後に経路を予告する。",
+    "field": "郵便に関する装置又は付属具に関する。",
+    "background": "経路案内は配達前に用いる。",
+    "problem": "予告を経路選択に使えなくする。",
+    "solution": "配達完了時に経路票を出す機構を備える。",
+    "effect": "予告を経路選択に使えなくすることができる。",
+    "claims": [
+      "完了検知部と、経路票とを備え、配達終了後に経路を予告するように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7065"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "完了検知部"
+        },
+        {
+          "name": "経路票"
+        }
+      ]
+    },
+    "figureView": 3
+  },
+  {
+    "id": "free-7065",
+    "serial": 7065,
+    "kind": "patent",
+    "classCode": "E05",
+    "subject": "郵便",
+    "title": "封筒折目位置保存枠",
+    "abstract": "伸ばした封筒に折目位置を保持する。",
+    "field": "郵便に関する装置又は付属具に関する。",
+    "background": "折目は伸ばすと目立たなくなる。",
+    "problem": "消失した折目位置だけを示す。",
+    "solution": "折目位置で係止する可動指示片を備える。",
+    "effect": "消失した折目位置だけを示すことができる。",
+    "claims": [
+      "指示片と、保持枠とを備え、伸ばした封筒に折目位置を保持するように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7066"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "指示片"
+        },
+        {
+          "name": "保持枠"
+        }
+      ]
+    },
+    "figureView": 4
+  },
+  {
+    "id": "free-7066",
+    "serial": 7066,
+    "kind": "model",
+    "classCode": "A01",
+    "subject": "郵便",
+    "title": "未配達余白計測器",
+    "abstract": "配達されない封筒の余白を測る。",
+    "field": "郵便に関する装置又は付属具に関する。",
+    "background": "余白寸法は記入や印字に用いる。",
+    "problem": "配達されない状態で寸法だけを蓄積する。",
+    "solution": "未投函封筒を保持する測定台を備える。",
+    "effect": "配達されない状態で寸法だけを蓄積することができる。",
+    "claims": [
+      "測定台と、寸法指針とを備え、配達されない封筒の余白を測るように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7061"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "測定台"
+        },
+        {
+          "name": "寸法指針"
+        }
+      ]
+    },
+    "figureView": 5
+  },
+  {
+    "id": "free-7067",
+    "serial": 7067,
+    "kind": "patent",
+    "classCode": "B02",
+    "subject": "階段",
+    "title": "未昇段数計測器",
+    "abstract": "通過しなかった段数だけを表示する。",
+    "field": "階段に関する装置又は付属具に関する。",
+    "background": "階段の計数は昇降実績を測る。",
+    "problem": "利用されなかった段を計上する。",
+    "solution": "全段数から接地段数を減じる計数部を備える。",
+    "effect": "利用されなかった段を計上することができる。",
+    "claims": [
+      "接地検知部と、差分計数部とを備え、通過しなかった段数だけを表示するように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7068"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "接地検知部"
+        },
+        {
+          "name": "差分計数部"
+        }
+      ]
+    },
+    "figureView": 6
+  },
+  {
+    "id": "free-7068",
+    "serial": 7068,
+    "kind": "model",
+    "classCode": "C03",
+    "subject": "階段",
+    "title": "踊場滞在時間復元器",
+    "abstract": "退出後に滞在時間を再現する。",
+    "field": "階段に関する装置又は付属具に関する。",
+    "background": "退出すると滞在は終わる。",
+    "problem": "滞在した時間だけ表示上に残す。",
+    "solution": "退出時に直前の時間を再計時する表示器を備える。",
+    "effect": "滞在した時間だけ表示上に残すことができる。",
+    "claims": [
+      "退出検知部と、再計時部とを備え、退出後に滞在時間を再現するように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7069"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "退出検知部"
+        },
+        {
+          "name": "再計時部"
+        }
+      ]
+    },
+    "figureView": 7
+  },
+  {
+    "id": "free-7069",
+    "serial": 7069,
+    "kind": "patent",
+    "classCode": "D04",
+    "subject": "階段",
+    "title": "手すり未把持区間表示器",
+    "abstract": "握られなかった手すりを表示する。",
+    "field": "階段に関する装置又は付属具に関する。",
+    "background": "手すりは握る区間を支持する。",
+    "problem": "使用されない区間を可視化する。",
+    "solution": "非接触区画を点灯する手すり格子を備える。",
+    "effect": "使用されない区間を可視化することができる。",
+    "claims": [
+      "接触格子と、区画灯とを備え、握られなかった手すりを表示するように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7070"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "接触格子"
+        },
+        {
+          "name": "区画灯"
+        }
+      ]
+    },
+    "figureView": 8
+  },
+  {
+    "id": "free-7070",
+    "serial": 7070,
+    "kind": "model",
+    "classCode": "E05",
+    "subject": "階段",
+    "title": "最終段到達後案内板",
+    "abstract": "到達してから最終段を案内する。",
+    "field": "階段に関する装置又は付属具に関する。",
+    "background": "案内は到達前に必要となる。",
+    "problem": "案内の先行性を排除する。",
+    "solution": "最終段の荷重で案内札を出す機構を備える。",
+    "effect": "案内の先行性を排除することができる。",
+    "claims": [
+      "荷重検知子と、案内札とを備え、到達してから最終段を案内するように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7071"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "荷重検知子"
+        },
+        {
+          "name": "案内札"
+        }
+      ]
+    },
+    "figureView": 9
+  },
+  {
+    "id": "free-7071",
+    "serial": 7071,
+    "kind": "patent",
+    "classCode": "A01",
+    "subject": "階段",
+    "title": "階段踏面空席保持具",
+    "abstract": "一段の踏面を使用不能のまま空ける。",
+    "field": "階段に関する装置又は付属具に関する。",
+    "background": "踏面は足を置くために設ける。",
+    "problem": "踏面の空席を維持する。",
+    "solution": "踏面中央を占有する中空枠を備える。",
+    "effect": "踏面の空席を維持することができる。",
+    "claims": [
+      "中空枠と、固定脚とを備え、一段の踏面を使用不能のまま空けるように構成された装置。"
+    ],
+    "review": "本来の用途から独立した作用を構成により実現している。無用性を認める。",
+    "verdict": "approved",
+    "citations": [
+      "free-7072"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "中空枠"
+        },
+        {
+          "name": "固定脚"
+        }
+      ]
+    },
+    "figureView": 10
+  },
+  {
+    "id": "free-7072",
+    "serial": 7072,
+    "kind": "model",
+    "classCode": "B02",
+    "subject": "階段",
+    "title": "昇降差相殺表示器",
+    "abstract": "元の階に戻った時点で昇降数を零にする。",
+    "field": "階段に関する装置又は付属具に関する。",
+    "background": "昇降数は往復で増加する。",
+    "problem": "往復の実績を累積しないようにする。",
+    "solution": "到達階照合後に数値を相殺する回路を備える。",
+    "effect": "往復の実績を累積しないようにすることができる。",
+    "claims": [
+      "階位置検知部と、相殺回路とを備え、元の階に戻った時点で昇降数を零にするように構成された装置。"
+    ],
+    "review": "記載された構成は既存の構成から容易に想到でき、無用性の進歩性を認めない。",
+    "verdict": "rejected",
+    "citations": [
+      "free-7067"
+    ],
+    "figure": {
+      "parts": [
+        {
+          "name": "階位置検知部"
+        },
+        {
+          "name": "相殺回路"
+        }
+      ]
+    },
+    "figureView": 11
+  }
+].map(({serial,id,kind,classCode,subject,...content})=>sample(id,serial,kind,classCode,subject,content));
+const ADMIRAL_ELEVATOR = sample('adm-012', 8012, 'patent', 'B02', 'エレベーター 昇降機 昇降装置 ADMIRAL アドミラル ETERNAL ELEVATOR', {
+  "date": "2026-12-05",
+  "title": "到着先連続型昇降装置",
+  "abstract": "指定階への到着ごとに別の昇降機へ乗り継がせ、個々の運行を完了させながら移動全体を終了させない。",
+  "field": "昇降装置における到着判定及び乗継経路の制御に関する。",
+  "background": "従来の昇降装置では、指定階に到着すると乗客は目的地に向けて退出する。",
+  "problem": "指定階への到着によって昇降装置の利用が終了することを防ぐ。",
+  "solution": "指定階への到着を検知して到着音を発し、開扉時に次のかごへの通路を形成する。次のかごに新たな階数選択部を設け、同じ手順を繰り返す。",
+  "effect": "到着実績を継続的に積算しつつ、最終目的地への到達を運行記録の対象外とすることができる。",
+  "claims": [
+    "階数選択部、到着検知部、到着音発生部、及び開扉時に次の昇降装置のかごに接続する乗継部を備え、各回の到着後に新たな階数選択を受け付ける昇降装置。"
+  ],
+  "review": "到着回数を増加させながら移動の終了を生じさせない。到着の成功と目的の達成を分離する構成に無用性を認める。",
+  "citations": [
+    "decisions",
+    "free-7072"
+  ],
+  "figure": {
+    "parts": [
+      {
+        "name": "階数選択部"
+      },
+      {
+        "name": "到着検知部"
+      },
+      {
+        "name": "かご"
+      },
+      {
+        "name": "乗継部"
+      }
+    ]
+  },
+  "figureView": 6
+});
+const CATALOG = [...COLD, ...UMBRELLAS, ...GENERAL, ...EXTRA_FREE, ADMIRAL_ELEVATOR];
 const SAMPLE_BY_ID = new Map([...CATALOG, SELF].map((entry) => [entry.id, entry]));
 const LENSES = [
   '閉館直後の展示室と来館者計数', '録音に含まれなかった時間', '組版における頁の裏側',
@@ -2680,11 +5094,11 @@ function homeView(route) {
           </div></fieldset>
           <label class="search-label" for="query">キーワード</label>
           <input id="query" class="search-input" name="q" type="search" enterkeyhint="search" spellcheck="false"
-            autocapitalize="off" maxlength="${QUERY_LIMIT}" value="${html(query)}" placeholder="例：冷蔵庫、傘、申請書"
+            autocapitalize="off" maxlength="${QUERY_LIMIT}" value="${html(query)}" placeholder="例：冷蔵庫、傘、鉛筆、電卓"
             aria-describedby="query-error">
           <p id="query-error" class="search-error" role="alert" hidden></p>
           <div class="search-examples"><span>入力例</span>
-            ${['冷蔵庫', '傘', '申請書'].map((word) => `<button type="button" data-action="example" data-word="${word}">${word}</button>`).join('')}
+            ${['冷蔵庫', '傘', '鉛筆', '椅子', '電卓', '時計'].map((word) => `<button type="button" data-action="example" data-word="${word}">${word}</button>`).join('')}
           </div>
           <div class="search-actions">
             <button class="button button-primary" type="submit">${icon('search')} 検索</button>
@@ -2694,7 +5108,7 @@ function homeView(route) {
         <div class="key-guide search-source">
           <div aria-live="polite">
             <p class="key-guide-message"></p>
-            <p class="key-guide-note">キーなしでも「冷蔵庫」「傘」などの見本公報を検索できます。</p>
+            <p class="key-guide-note">キーなしで101件の収録公報（特別公報を含む）を検索できます。</p>
           </div>
           ${apiKeyButton()}
         </div>
@@ -3017,6 +5431,7 @@ function publicationView(route, id) {
           ${documentSection('claims', claimHeading, claims)}
           ${documentSection('review', '無用性審査結果', `<div class="review-block ${html(entry.verdict)}">${verdictBadge(entry)}<p>${html(entry.review)}</p></div>`)}
           ${documentSection('citations', '引用公報', citations.length ? recordLinks(citations, batch?.id) : '<p>該当する引用公報はありません。</p>')}
+          ${entry.id === 'adm-012' && entry.source === 'sample' ? documentSection('external-references', '出願者・関連資料', '<p>出願者：<a href="https://masato-lab.pages.dev/admiral-industries/">ADMIRAL INDUSTRIES</a></p><p><a href="https://masato-lab.pages.dev/admiral-industries/research/adm-012.html">技術資料 ADM-RD-012</a> ／ <a href="https://masato-lab.pages.dev/apps/toto-nippo/2026-12-05-elevator.html">東都日報　運行開始の記事</a></p>') : ''}
         </div>
       </article>
       <aside class="document-side">
