@@ -1,6 +1,6 @@
 const MODELS = {
   'gpt-5.4-mini': 'GPT-5.4 mini',
-  'gpt-5.4-nano': 'GPT-5.4 nano'
+  'gpt-6-luna': 'GPT-6 Luna'
 };
 const DEFAULT_MODEL = 'gpt-5.4-mini';
 const API_ORIGIN = 'https://api.openai.com/v1';
