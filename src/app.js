@@ -284,7 +284,7 @@ function homeView(route) {
         <div class="key-guide search-source">
           <div aria-live="polite">
             <p class="key-guide-message"></p>
-            <p class="key-guide-note">キーなしで101件の収録公報（特別公報を含む）を検索できます。</p>
+            <p class="key-guide-note">キーなしで${SAMPLE_BY_ID.size}件の収録公報（特別公報を含む）を検索できます。</p>
           </div>
           ${apiKeyButton()}
         </div>
